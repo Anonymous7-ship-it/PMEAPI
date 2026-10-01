@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Dataset (IMPORTANT - this is huge!)
+data/
+datasets/
+*.jpeg
+*.jpg
+*.png
+
+# Model checkpoints (can be regenerated)
+results/checkpoints/*.pt
+results/patches/*.pt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Environment
+.env
+*.log
+
+# MPS cache
+.mps/
+.cache/
