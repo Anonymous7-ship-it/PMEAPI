@@ -17,12 +17,10 @@ On the reported ImageNette evaluation (1,000 paired images), PMEAPI achieves **9
 * [Architecture](#architecture)
 * [Experimental Results](#experimental-results)
 * [Installation](#installation)
-* [Quick Start](#quick-start)
 * [Project Structure](#project-structure)
 * [Configuration](#configuration)
 * [Evaluation Metrics](#evaluation-metrics)
 * [Experimental Methodology](#experimental-methodology)
-* [Limitations](#limitations)
 * [References](#references)
 
 ---
